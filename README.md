@@ -10,7 +10,7 @@ Annuri is free, requires no account, and runs on macOS 14 or later on Apple sili
 
 ## Getting started
 
-1. On the release page, open **Assets** and download the signed, notarized disk image. It is currently listed as `Drift.dmg`.
+1. On the release page, open **Assets** and download `Annuri.dmg`, the signed, notarized disk image. Older download links to `Drift.dmg` still work.
 2. Open the disk image, drag **Annuri** into **Applications**, then launch it.
 3. Choose a wallpaper category in the welcome window.
 
